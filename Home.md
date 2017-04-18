@@ -5,4 +5,4 @@ Welcome to the jrexample wiki!
 | 1 | 2 | 3 |
 
 
-[Subsection 1]
+[[Subsection 1]]
